@@ -1,13 +1,13 @@
 {
   "order": 1,
   "date": "December 2026",
-  "title": "A December date with the European Marine Board?",
-  "body": "We might be speaking at the **European Marine Board (EMB) Third Thursday Science** webinar series this December. Nothing is final yet, so call it a save-the-maybe-date.\n\nMore details are coming as soon as it's confirmed: the topic, the date and how to join.",
-  "tag": "Research, Upcoming talk",
-  "image": "/assets/images/news/european-marine-board-logo.png",
-  "imageAlt": "European Marine Board logo",
-  "imageFit": "contain",
-  "imagePosition": "",
-  "url": "",
-  "urlLabel": ""
+  "title": "Confirmed: I'm speaking at the European Marine Board on 17 December",
+  "body": "It's official! On **Thursday 17 December, 14:00–15:00 CET**, I'll be speaking at the **European Marine Board's 66th Third Thursday Science webinar**, alongside my supervisor, Prof. Lisandro Benedetti-Cecchi.\n\nOur topic: **Boosting marine biodiversity monitoring: challenges and opportunities**. I'll show how we combine underwater photos and video, aerial and satellite imagery and 3D photogrammetry with deep learning to monitor canopy-forming macroalgae, _Posidonia oceanica_ meadows and reef fish in the Tuscan Archipelago.\n\nIt's online and open to all. [Event details on the EMB website](https://www.marineboard.eu/events/boosting-marine-biodiversity-monitoring-challenges-and-opportunities).",
+  "tag": "Research, Talk",
+  "image": "/assets/images/news/emb-webinar-17-december-2026.jpg",
+  "imageAlt": "EMB Third Thursday Science webinar poster: Boosting marine biodiversity monitoring: challenges and opportunities, with Prof. Lisandro Benedetti-Cecchi and Dolapo Salim Olatoye, Thursday 17 December 2026",
+  "imageFit": "cover",
+  "imagePosition": "50% 35%",
+  "url": "https://us06web.zoom.us/webinar/register/WN_aOR0RtmlToaUWj5GtNzx0w",
+  "urlLabel": "Register on Zoom"
 }
